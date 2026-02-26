@@ -1,13 +1,12 @@
-<!-- More info, tips and tricks for making GitHub Profile README can be found in my article at https://towardsdatascience.com/build-a-stunning-readme-for-your-github-profile-9b80434fe5d7 -->
-
 <!-- Your title -->
 ## Hi, I'm Raul Victor. <img src="https://raw.githubusercontent.com/victorraulsm/victorraulsm/main/images/wave.gif" width="30px" height="30px" />
 
-I'm a DevOps Engineer, living in Brazil and currently working at [KXP Consulting](https://kxp.consulting/). 
+I'm a SRE (Site Reliability Engineering), living in Brazil and currently working at [KXP Consulting](https://kxp.consulting/).
 
 <img align="center" src="https://raw.githubusercontent.com/victorraulsm/victorraulsm/main/images/coding.gif" width="120px" height="120px" />
 
 ## 🔧 Technologies & Tools
+
 <a href="https://github.com/victorraulsm/victorraulsm">
   <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40"/>
   <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40"/>
@@ -26,7 +25,6 @@ I'm a DevOps Engineer, living in Brazil and currently working at [KXP Consulting
   <img align="center" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" width="40" height="40"/>
 </a>
 
-
 ## &#x1f4c8; GitHub Stats
 
 <a href="https://github.com/victorraulsm/victorraulsm">
@@ -39,7 +37,7 @@ I'm a DevOps Engineer, living in Brazil and currently working at [KXP Consulting
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorraulsm&hide=java,%20javascript,%20scss,html,php,css,tex,smarty&langs_count=6&layout=compact&theme=github_dark" />
 </a>
 
-## Where you can find me 
+## Where you can find me
 
 [![LinkedIn][1.2]][1]
 
@@ -52,4 +50,3 @@ I'm a DevOps Engineer, living in Brazil and currently working at [KXP Consulting
 <!-- links to your social media accounts -->
 
 [1]: https://www.linkedin.com/in/victorraulsm/
-
